@@ -1,0 +1,2 @@
+美食网-移动端.apk filter=lfs diff=lfs merge=lfs -text
+build/app/outputs/flutter-apk/app-release.apk filter=lfs diff=lfs merge=lfs -text
